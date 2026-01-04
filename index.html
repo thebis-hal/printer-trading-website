@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    
+    
+    <link rel="stylesheet" href="CSS/style.css">
+    <!--This style.css is used to link web pages for designing -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@300&display=swap" rel="stylesheet">
+    <!-- This link is used for the font family-->
+    <script src="JS/java.js"></script>
+    <title>ZeroxWorld</title>
+    <style>
+        p {
+            color: white;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+            font-size: 50px;
+            margin-top: -135px;
+            padding: 0px 0px 55px 210px;
+
+        }
+        body{
+            
+            
+            background: #DAE2F8;
+            background: linear-gradient(to right,#D6A4A4,#DAE2F8);
+           
+        }
+        
+        /* Styles for individual flex items. it establish the flex formatting context for its children */
+        
+    .row{
+        display: flex;
+        flex-wrap: wrap;
+    }
+
+        
+    </style>
+
+
+</head>
+
+<body>
+    <header> <!-- header section for a document or a specific section of a document. It provide the heading to the contents -->
+        <div class="firstpage"> <!--  used to group and structure content on a webpage. It is a block level element.-->
+
+            <div class="navbar">
+
+                <div class="navlogo">
+
+                    <div class="img"><img src="Image/ZeroxWorld-removebg-preview.png" class="logo" alt="Logo"></div> <!--alt is used for showing its value which is stored in it in case of site slow or   -->
+
+                    <div class="search">
+                        <div>
+                            <input class="box" type="text"  placeholder="Search">
+                        </div>
+                        <div>
+                            <button class="button"> <img src="Image/Saerch1.png" class="anu" alt=""> </button>
+                        
+                        </div>
+                        <div> <button class="button"><img src="Image/ccart.jpg" class="anu" alt=""> </button></div>
+                        
+                    </div>
+
+
+                </div>
+
+
+
+
+            </div>
+
+        </div>
+    </header>
+
+    <div class="pmenu">
+        <div class="navmenu">
+
+
+
+            <a href="index.html" class="menu">Home</a>
+            <a href="Pages/products.html" class="menu">Products</a>
+            <a href="Pages/blog.html" class="menu">Blog</a>
+            <a href="Pages/contact.html" class="menu">About Us</a>
+            <a href="Pages/research.html" class="menu">Research</a>
+            <a href="#" class="menu"></a>
+
+
+        </div>
+    </div>
+    <div class="container">
+        
+
+
+
+        <div class="roww">
+            <div class="col-2">
+                <h1 style="margin-left: 155px;">Print Your Thought</h1>
+                <p style="font-size: 20px; padding-top: 15%;margin-left: -7%;font-family: 'Kalam', cursive;">
+                    "Welcome to ZeroxWorld, where your printing needs meet exceptional quality! <br> At 
+                    ZeroxWorld, we take pride in offering you a one-stop destination for high-quality <br>
+                    printers.  Your journey to superior print quality starts here at <br>
+                    ZeroxWorld!" <br>
+                </p>
+
+            </div>
+            <div class="col-2">
+                
+            </div>
+        </div>
+        <div class="slider" id="img">
+            <div class="contain">
+                <img id="1" src="Image/printer2-removebg-preview.png"> 
+                <img id="2" style="display: none;" src="Image/fprinter2.png" alt="">
+            </div>
+        </div>
+
+
+        
+    </div>
+    <button onclick="toggle()" style="padding: 14px 15px 16px; margin-left: 20%; border-radius: 55%;color: white;font-size: 20px;font-weight: 200px; border: 0px;cursor:pointer; background-image: url(Image/background-texture-gradient-light-purple-hd-wallpaper.jpg);"> View More...</button>
+    
+
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="footer-col">
+                    <h4>Company</h4>
+                    <ul> <!-- Ul is used to for listing the without using -->
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Our Services</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Get Help</h4>
+                    <ul>
+                        
+                        <li><a href="#">returns</a></li>
+                        <li><a href="#">order status</a></li>
+                        <li><a href="#">payment options</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Online Shop</h4>
+                    <ul>
+                        <li><a href="#">Inkjet Printer</a></li>
+                        <li><a href="#">Dotmatrix Printer</a></li>
+                        <li><a href="#">Laser Printer</a></li>
+                        <li><a href="#">Pocket Printer</a></li>
+                    </ul>
+                </div>
+                
+
+                <div class="footer-col1">
+                    <br>
+                    <br>
+                    <h4 >Follow Us</h4>
+                    <div class="social-links">
+                        <a href="#"><img src="Image/fb.png" class="mm" alt=""></a>
+                        <a href="#"><img src="Image/mail.png" class="mm" alt=""></a>
+                        <a href="https://www.instagram.com/_rollex_sir_.hirdesh/"><img src="Image/insta.webp" class="mm" alt=""></a>
+                        
+                    </div>
+                </div>
+            </div>
+           
+        </div>
+        <hr>
+        <p class="copy" >&copy; 2024 ZeroxWorld</p>
+   </footer>
+   
+</body>
+
+</html>
